@@ -58,3 +58,7 @@
 	path = gcweb-pr2907
 	url = https://github.com/ServiceCanada/wet-boew-demos.git
 	branch = gcweb-pr2907
+[submodule "gcweb-pr2909"]
+	path = gcweb-pr2909
+	url = https://github.com/ServiceCanada/wet-boew-demos.git
+	branch = gcweb-pr2909
